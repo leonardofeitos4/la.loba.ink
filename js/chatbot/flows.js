@@ -31,7 +31,7 @@ const flows = {
     chips: [
       { l: '✒️ Quero fazer uma tattoo', f: 'tattoo' },
       { l: '🌿 Conhecer os estilos', f: 'estilos' },
-      { l: '🎨 Desenhos disponíveis', f: 'disponiveis' },
+      // { l: '🎨 Desenhos disponíveis', f: 'disponiveis' }, // oculto até haver artes
       { l: '🐺 Primeira tattoo', f: 'primeira' },
       { l: '🎬 Ver vídeos', f: 'videos' },
       { l: '📍 Guest spots', f: 'guest' },
