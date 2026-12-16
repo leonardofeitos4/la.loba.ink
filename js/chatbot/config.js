@@ -8,7 +8,7 @@ const CONFIG = {
   WA_PREFIX: 'Olá! Vim do biolink da La Loba Ink e',
   BOT_NAME: 'Luna',
   // Google Analytics: cole aqui o ID (G-XXXXXXXXXX). Vazio = desligado.
-  GA_ID: '',
+  GA_ID: 'G-K466F60V8B',
   // Alerta de interação no WhatsApp (api/notify.js na Vercel). Vazio = desligado.
   NOTIFY_URL: '',
   typingDelayMin: 1400,
